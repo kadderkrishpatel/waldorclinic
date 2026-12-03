@@ -7,7 +7,6 @@ import {
   Introduction,
   MicroneedlingHero,
   Myths,
-  SessionSteps,
   SuccessStories,
   Team,
   WhyRightFit,
@@ -45,9 +44,9 @@ const offers = cocktailCollections.flatMap((collection) =>
  * (Success Stories now uses the client's 5 real microneedling reviews.)
  *
  * Removed on request (components still exist in the microneedling folder):
- * "Complimentary in Every Session" (IncludedStrip), "For Hair and Scalp"
- * (ScalpBlock) and the custom "Ready for Your Cocktail?" footer CTA
- * (microneedlingFooterCTA).
+ * "How your session is built" (SessionSteps), "Complimentary in Every Session"
+ * (IncludedStrip), "For Hair and Scalp" (ScalpBlock) and the custom
+ * "Ready for Your Cocktail?" footer CTA (microneedlingFooterCTA).
  */
 export default function MicroneedlingPage() {
   return (
@@ -59,7 +58,6 @@ export default function MicroneedlingPage() {
       />
       <MicroneedlingHero />
       <Introduction />
-      <SessionSteps />
       <CocktailMenu />
       <Myths />
       <FindCocktail />
