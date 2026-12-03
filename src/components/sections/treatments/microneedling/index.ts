@@ -9,4 +9,5 @@ export { default as ScalpBlock } from "./ScalpBlock";
 export { default as WhyRightFit } from "./WhyRightFit";
 export { default as Benefits } from "./Benefits";
 export { default as Team } from "./Team";
+export { default as SuccessStories } from "./SuccessStories";
 export { default as Faq } from "./Faq";

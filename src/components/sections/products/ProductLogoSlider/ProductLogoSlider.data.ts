@@ -19,6 +19,25 @@ export interface ProductLogoSliderData {
   logos: LogoItem[];
 }
 
+/**
+ * Order requested by the client (same as the home page slider). Ids listed
+ * here come first, in this order; every other logo follows in its original
+ * order ("and rest"). TODO: add "Vogue Business" (id 15) after id 12 once the
+ * logo file is supplied.
+ *   14 British Vogue, 12 Beauty Awards, 13 Beauty Awards Finalist,
+ *   5 London on the Inside, 8 Salon, 11 The London Mother
+ */
+const CLIENT_LOGO_ORDER = [14, 12, 13, 5, 8, 11];
+
+function orderLogos(items: LogoItem[]): LogoItem[] {
+  const first = CLIENT_LOGO_ORDER.flatMap((id) =>
+    items.filter((item) => item.id === id),
+  );
+  const rest = items.filter((item) => !CLIENT_LOGO_ORDER.includes(item.id));
+
+  return [...first, ...rest];
+}
+
 export const productLogoSliderData: ProductLogoSliderData = {
   eyebrow: "AS SEEN ON",
   heading: {
@@ -27,7 +46,7 @@ export const productLogoSliderData: ProductLogoSliderData = {
   },
   description:
     "Recognised for clinical skincare excellence and restorative medical aesthetics by premier British and international media.",
-  logos: [
+  logos: orderLogos([
     {
       id: 1,
       name: "The Irish News",
@@ -140,5 +159,5 @@ export const productLogoSliderData: ProductLogoSliderData = {
       height: 120,
       containerClass: "max-w-[130px] sm:max-w-[150px] h-8 sm:h-9",
     },
-  ],
+  ]),
 };
