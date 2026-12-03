@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import { Description, Eyebrow, Heading } from "@/src/components/ui/Typography";
+import { Eyebrow, Heading } from "@/src/components/ui/Typography";
 import useSectionReveal from "@/src/components/hooks/useSectionReveal";
 import { whyRightFit } from "./Microneedling.data";
 
@@ -21,12 +21,6 @@ export default function WhyRightFit() {
             before={whyRightFit.quote}
           />
 
-          {/* Divider between the quote and the supporting text */}
-          <span className="my-8 block h-px w-16 bg-[#C5A375]/60 lg:my-10" />
-
-          <Description className="max-w-[700px] text-[15px] leading-[1.75] text-[#F3ECE3]/85 sm:text-base lg:text-[17px]">
-            {whyRightFit.description}
-          </Description>
         </div>
       </div>
 

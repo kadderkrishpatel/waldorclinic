@@ -19,6 +19,29 @@ export interface LogoSliderData {
   logos: LogoItem[];
 }
 
+/**
+ * Order requested by the client. Ids listed here come first, in this order;
+ * every other logo follows in its original order ("and rest").
+ *
+ *   1 British Vogue
+ *   2 Beauty Awards              (Safety in Beauty London Diamond Awards)
+ *   3 Vogue Business             (TODO: no logo file yet; add as id 15, put 15 here)
+ *   4 Beauty Awards Finalist     (Pure Beauty Awards Finalist)
+ *   5 London on the Inside
+ *   6 Salon
+ *   7 The London Mother
+ */
+const CLIENT_LOGO_ORDER = [14, 12, 13, 5, 8, 11];
+
+function orderLogos(items: LogoItem[]): LogoItem[] {
+  const first = CLIENT_LOGO_ORDER.flatMap((id) =>
+    items.filter((item) => item.id === id),
+  );
+  const rest = items.filter((item) => !CLIENT_LOGO_ORDER.includes(item.id));
+
+  return [...first, ...rest];
+}
+
 export const logoSliderData: LogoSliderData = {
   eyebrow: "AS SEEN ON",
   heading: {
@@ -27,7 +50,7 @@ export const logoSliderData: LogoSliderData = {
   },
   description:
     "Recognised for clinical skincare excellence and restorative medical aesthetics by premier British and international media.",
-  logos: [
+  logos: orderLogos([
     {
       id: 1,
       name: "The Irish News",
@@ -140,5 +163,5 @@ export const logoSliderData: LogoSliderData = {
       height: 120,
       containerClass: "max-w-[130px] sm:max-w-[150px] h-8 sm:h-9",
     },
-  ],
+  ]),
 };

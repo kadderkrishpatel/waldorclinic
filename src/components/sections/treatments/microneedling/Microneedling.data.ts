@@ -52,8 +52,7 @@ export const microneedlingIntro = {
   eyebrow: "ONE FOUNDATION, YOUR COCKTAIL",
   heading: "Microneedling, Mixed for Your Skin Alone",
   paragraphs: [
-    "Every microneedling session at WALDOR begins with the same foundation: our proprietary Korean electroporation pen. Ultra fine needles create thousands of micro channels that awaken your skin’s own repair process, while a gentle electrical current carries your cocktail far deeper than a serum ever could on its own. Because the pen works with such precision, and every depth is set for your skin zone by zone, recovery is remarkably quick.",
-    "What we infuse is where WALDOR is different. Our peptide and exosome cocktails are formulated and made in our laboratories in Korea, exclusively for our clinic. Your aesthetician chooses yours with you, guided by your skin, your goals and the result you want to see.",
+    "Every session at WALDOR begins with the same foundation. Ultra fine needles create thousands of micro channels that awaken your skin’s own repair process, while a gentle electrical current carries your cocktail deeper than a serum ever could on its own.",
   ],
 };
 
@@ -122,7 +121,7 @@ export const cocktailMenu = {
   headingBefore: "Three Collections.",
   headingHighlight: "One Exclusive Lab.",
   intro:
-    "Every cocktail is delivered through our proprietary electroporation pen. Start with Refine for targeted results, move to Regenerate for deeper repair, or reserve our most advanced exosome mixology for a true reset.",
+    "Start with Refine for targeted results, move to Regenerate for deeper repair, or reserve our most advanced exosome mixology for a true reset.",
   exclusiveLabel: "Exclusive to WALDOR",
 };
 
@@ -285,7 +284,7 @@ export const myths = {
     {
       myth: "“I’ll need a week at home.”",
       truth:
-        "Our proprietary electroporation pen, paired with calming cocktails and LED therapy, keeps recovery remarkably quick. Most clients return to their day straight away.",
+        "Calming cocktails and depths tailored to your skin keep recovery remarkably quick. Most clients return to their day straight away.",
     },
     {
       myth: "“Deeper needles mean better results.”",
@@ -300,7 +299,7 @@ export const myths = {
     {
       myth: "“Microneedling is microneedling. The serum doesn’t matter.”",
       truth:
-        "At WALDOR, the cocktail is the treatment. Our peptide and exosome cocktails are made in our laboratories in Korea, then carried deeper by electroporation, so every session works harder for your skin.",
+        "At WALDOR, the cocktail is the treatment. Each one is chosen for your skin and carried deeper by electroporation, so every session works harder for you.",
     },
     {
       myth: "“It isn’t for sensitive skin.”",
@@ -308,8 +307,6 @@ export const myths = {
         "With the right depth and the right cocktail, sensitive and redness prone skin can respond beautifully. Our Exosome and ZO® Rozatrol cocktails are designed for exactly that, and we always assess suitability first.",
     },
   ],
-  closingLine:
-    "Extensive care, a bespoke plan, tailored depths, our proprietary pen and our most advanced cocktails. That is how we achieve results like no other, with less downtime than you would expect.",
   cta: {
     label: "Book Your Cocktail",
     href: MICRONEEDLING_BOOKING_URL,
@@ -329,44 +326,44 @@ export const findCocktail = {
   rows: [
     {
       concern: "Dehydration and dullness",
-      cocktails: "HydraGlass™ Peptide · Exosome + NAD+",
+      cocktails: "HydraGlass™ Peptide | Exosome + NAD+",
     },
     {
       concern: "Enlarged pores, oiliness, rough texture",
-      cocktails: "Refining Retinol Peptide · Exosome + PDRN2000",
+      cocktails: "Refining Retinol Peptide | Exosome + PDRN2000",
     },
     {
       concern: "Pigmentation, dark spots, uneven tone",
-      cocktails: "Melatone Balance Peptide · ZO® Brightalive · Exosome + NAD+",
+      cocktails: "Melatone Balance Peptide | ZO® Brightalive | Exosome + NAD+",
     },
     {
       concern: "Redness and rosacea prone skin",
-      cocktails: "ZO® Rozatrol · Exosome · Exosome + PDRN2000",
+      cocktails: "ZO® Rozatrol | Exosome | Exosome + PDRN2000",
     },
     {
       concern: "Loss of firmness and elasticity",
-      cocktails: "Multi Peptide Repair · ZO® Firming · Exosome + NAD+",
+      cocktails: "Multi Peptide Repair | ZO® Firming | Exosome + NAD+",
     },
     {
       concern: "Sensitised or recovering skin",
-      cocktails: "Exosome · Exosome + PDRN2000",
+      cocktails: "Exosome | Exosome + PDRN2000",
     },
     {
       concern: "Acne scarring and uneven texture",
-      cocktails: "PRP Regeneration · Exosome + PDRN2000 · Exosome + NAD+",
+      cocktails: "PRP Regeneration | Exosome + PDRN2000 | Exosome + NAD+",
     },
     {
       concern: "Fine lines and wrinkles",
       cocktails:
-        "Refining Retinol Peptide · Exosome + NAD+ · Exosome + PDRN2000",
+        "Refining Retinol Peptide | Exosome + NAD+ | Exosome + PDRN2000",
     },
     {
       concern: "Tired skin and lost vitality",
-      cocktails: "Multi Peptide Repair · Exosome + NAD+",
+      cocktails: "Multi Peptide Repair | Exosome + NAD+",
     },
     {
       concern: "Thinning, ageing skin",
-      cocktails: "Multi Peptide Repair · Exosome + PDRN2000 · Exosome + NAD+",
+      cocktails: "Multi Peptide Repair | Exosome + PDRN2000 | Exosome + NAD+",
     },
   ],
 };
@@ -410,8 +407,6 @@ export const scalpMicroneedling = {
 export const whyRightFit = {
   eyebrow: "WHY WE’RE THE RIGHT FIT?",
   quote: "“Your skin deserves a cocktail made for it, not a serum made for everyone.”",
-  description:
-    "At WALDOR, the cocktail is the treatment. Ours are developed and made in our own laboratories in Korea, chosen for you by an aesthetician who has studied your skin, and delivered by our proprietary pen. That is the WALDOR difference.",
   leftImage: asset("/assets/waldor/decorations/whychoose-left.png"),
 };
 
@@ -438,24 +433,10 @@ export const microneedlingBenefits = {
         "Microneedling triggers your skin’s own renewal, so results build over weeks.",
     },
     {
-      id: "formulations-you-cannot-get-elsewhere",
-      number: "03",
-      title: "Formulations you cannot get elsewhere",
-      description:
-        "Our peptide and exosome cocktails are made only for WALDOR.",
-    },
-    {
       id: "visible-refinement",
-      number: "04",
+      number: "03",
       title: "Visible refinement",
       description: "Smoother texture, tighter looking pores, more even tone.",
-    },
-    {
-      id: "minimal-downtime",
-      number: "05",
-      title: "Minimal downtime",
-      description:
-        "Our proprietary pen and tailored depths mean most clients return to their day straight away with only a light flush.",
     },
   ],
 };
@@ -475,6 +456,54 @@ export const microneedlingTeam = {
 };
 
 /* ------------------------------------------------------------------ */
+/* 14 Success stories                                                  */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Real client reviews supplied by the client, kept word for word (including
+ * their spelling and emojis). `treatment` is the short label under the name,
+ * taken from what each review says.
+ */
+export const microneedlingSuccessStories = {
+  eyebrow: "SUCCESS STORIES",
+  rightImage: asset("/assets/waldor/decorations/success-right.png"),
+  headingBefore: "Refined Results,",
+  headingHighlight: "Natural Beauty",
+  testimonials: [
+    {
+      name: "Paris",
+      treatment: "Hair Microneedling",
+      review:
+        "I honestly couldn’t be happier with my results! I had hair microneedling done and the difference has been amazing. My hair has grown so much, and I’ve noticed such a big improvement in the thickness and overall condition of it. I’m so pleased with the results and my confidence has definitely grown along with my hair! ❤️\n\nThe whole experience has been fantastic, and I couldn’t recommend it enough. If you’re thinking about having it done, I would 100% say go for it! Thank you so much for giving me my hair confidence back! 🥰",
+    },
+    {
+      name: "Helen Vincent",
+      treatment: "Microneedling",
+      review:
+        "Really love coming to Waldour Clinic. I have had Hydraglass facials and microneedling with both Hend and Abbie, and both are amazing. Every member of the team I have interacted with has been exceptional, kind, and friendly. I don’t feel unnecessary upsell pressure which often turns me away from wanting to come back to places, and feel like the team genuinely care about getting good results for their clients.",
+    },
+    {
+      name: "Michelle Stefanie Gonzalez",
+      treatment: "Microneedling",
+      review:
+        "As I visited Waldor clinic a sense of calm and relief filled my body. The stunning interior and design shocked me, the service was tailored to my needs was spectacular! Looking forward to my next botox and microndeedling appointment, I couldn’t recommend a better experience 🤍",
+    },
+    {
+      name: "Annalise Williams",
+      treatment: "Microneedling",
+      review:
+        "Best facial ever! Visited Waldor Clinic and had my first microneedling treatment with Abbie. She was so bubbly, friendly and professional. Abbie listened to my targeted concerns and helped to make me feel better about my skin while giving a great thorough treatment to tackle my skin needs and problem areas. The result was amazing and I would highly recommend. Their products are luxury and high quality too! It is expensive but worth it!",
+    },
+    {
+      name: "Nez Hasan",
+      treatment: "HydraGlass™ with Microneedling Exosomes",
+      review:
+        "Had a course of HydraGlass facial with microneedling Exosomes, it’s been few months now and my skin texture and quality has definitely improved incredibly. Thank you to Waldor team, they have a client for life now.",
+    },
+  ],
+};
+
+/* ------------------------------------------------------------------ */
 /* 15 FAQ                                                              */
 /* ------------------------------------------------------------------ */
 
@@ -484,28 +513,10 @@ export const microneedlingFaq = {
   headingHighlight: "Often Asked",
   items: [
     {
-      id: 1,
-      question: "What makes WALDOR’s cocktails different?",
-      answer:
-        "Our peptide and exosome cocktails are formulated and made in our own laboratories in Korea, exclusively for WALDOR.",
-    },
-    {
       id: 2,
       question: "What is electroporation microneedling?",
       answer:
         "It combines microneedling with a gentle electrical current that temporarily opens the skin, so your cocktail is delivered more deeply than with microneedling alone.",
-    },
-    {
-      id: 3,
-      question: "Does it hurt?",
-      answer:
-        "We apply numbing cream before we begin, so most clients describe a light prickling or vibrating sensation rather than pain.",
-    },
-    {
-      id: 4,
-      question: "Is there any downtime?",
-      answer:
-        "Far less than you might expect. Thanks to our proprietary electroporation pen and depths tailored to your skin, most clients leave with a light flush and return to their day straight away. We recommend no makeup for 24 hours and careful sun protection afterwards.",
     },
     {
       id: 5,

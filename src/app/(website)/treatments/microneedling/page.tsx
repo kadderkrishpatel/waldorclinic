@@ -4,21 +4,16 @@ import {
   CocktailMenu,
   Faq,
   FindCocktail,
-  IncludedStrip,
   Introduction,
   MicroneedlingHero,
   Myths,
-  ScalpBlock,
   SessionSteps,
+  SuccessStories,
   Team,
   WhyRightFit,
 } from "@/src/components/sections/treatments/microneedling";
 // Existing trust bar (1000+ clients, 4.9 Google, 15+ years), reused as is.
-import {
-  BeforeAfter,
-  ServiceStats,
-  SuccessStories,
-} from "@/src/components/sections/treatments/hydra-glass";
+import { ServiceStats } from "@/src/components/sections/treatments/hydra-glass";
 import ServiceSchema from "@/src/components/seo/ServiceSchema";
 import {
   cocktailCollections,
@@ -45,11 +40,14 @@ const offers = cocktailCollections.flatMap((collection) =>
 /**
  * /treatments/microneedling
  *
- * Waiting on the client: microneedling before and after images and three
- * microneedling reviews. The slider and the Success stories section currently
- * show the HydraGlass content as a stand-in.
- * The closing CTA is the site footer, registered for this route in
- * app/(website)/layout.tsx.
+ * Hidden until the client sends microneedling photos:
+ *  - Before & After slider  -> add `<BeforeAfter />` with microneedling results
+ * (Success Stories now uses the client's 5 real microneedling reviews.)
+ *
+ * Removed on request (components still exist in the microneedling folder):
+ * "Complimentary in Every Session" (IncludedStrip), "For Hair and Scalp"
+ * (ScalpBlock) and the custom "Ready for Your Cocktail?" footer CTA
+ * (microneedlingFooterCTA).
  */
 export default function MicroneedlingPage() {
   return (
@@ -65,15 +63,10 @@ export default function MicroneedlingPage() {
       <CocktailMenu />
       <Myths />
       <FindCocktail />
-      <IncludedStrip />
-      <ScalpBlock />
       <ServiceStats />
-      {/* TODO: temporary HydraGlass slider. Swap for microneedling results once supplied. */}
-      <BeforeAfter />
       <WhyRightFit />
       <Benefits />
       <Team />
-      {/* TODO: temporary HydraGlass reviews. Swap for three microneedling reviews once supplied. */}
       <SuccessStories />
       <Faq />
     </>
