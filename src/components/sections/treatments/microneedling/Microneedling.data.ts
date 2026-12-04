@@ -480,7 +480,7 @@ export const microneedlingSuccessStories = {
       name: "Helen Vincent",
       treatment: "Microneedling",
       review:
-        "Really love coming to Waldour Clinic. I have had Hydraglass facials and microneedling with both Hend and Abbie, and both are amazing. Every member of the team I have interacted with has been exceptional, kind, and friendly. I don’t feel unnecessary upsell pressure which often turns me away from wanting to come back to places, and feel like the team genuinely care about getting good results for their clients.",
+        "Really love coming to Waldor Clinic. I have had Hydraglass facials and microneedling with both Hend and Abbie, and both are amazing. Every member of the team I have interacted with has been exceptional, kind, and friendly. I don’t feel unnecessary upsell pressure which often turns me away from wanting to come back to places, and feel like the team genuinely care about getting good results for their clients.",
     },
     {
       name: "Michelle Stefanie Gonzalez",

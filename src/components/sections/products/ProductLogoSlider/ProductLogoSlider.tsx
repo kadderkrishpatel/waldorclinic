@@ -3,12 +3,23 @@
 import Image from "next/image";
 import { Eyebrow } from "@/src/components/ui/Typography";
 import useSectionReveal from "@/src/components/hooks/useSectionReveal";
+import useMarqueeCenteredStart from "@/src/components/hooks/useMarqueeCenteredStart";
 import { productLogoSliderData } from "./ProductLogoSlider.data";
 import { cn } from "@/src/lib/utils";
+
+// Seconds for one full pass of the logos (the shared default is 40s).
+const SLIDER_DURATION = "28s";
 
 export default function ProductLogoSlider() {
   const sectionRef = useSectionReveal();
   const { eyebrow, logos } = productLogoSliderData;
+
+  // Start with the first three logos (Vogue, Beauty Awards, Vogue Business)
+  // in the middle of the bar instead of hidden under the left edge fade.
+  const { wrapRef, trackRef } = useMarqueeCenteredStart({
+    count: logos.length,
+    centerCount: 3,
+  });
 
   // Duplicate for seamless 100% infinite marquee loop
   const loopLogos = [...logos, ...logos];
@@ -31,9 +42,16 @@ export default function ProductLogoSlider() {
         </div>
 
         {/* Slide Bar / Infinite Marquee Track with Pure Alpha Mask (Seamless Merge) */}
-        <div className="relative overflow-hidden w-full group py-3 [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)] [-webkit-mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+        <div
+          ref={wrapRef}
+          className="relative overflow-hidden w-full group py-3 [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)] [-webkit-mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]"
+        >
           {/* Continuous Smooth Scrolling Row */}
-          <div className="flex w-max items-center gap-12 sm:gap-16 lg:gap-20 animate-marquee hover-pause py-3">
+          <div
+            ref={trackRef}
+            style={{ animationDuration: SLIDER_DURATION }}
+            className="flex w-max items-center gap-12 sm:gap-16 lg:gap-20 animate-marquee hover-pause py-3"
+          >
             {loopLogos.map((item, index) => (
               <div
                 key={`${item.id}-${index}`}

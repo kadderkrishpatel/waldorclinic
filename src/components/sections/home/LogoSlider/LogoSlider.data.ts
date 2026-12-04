@@ -25,13 +25,13 @@ export interface LogoSliderData {
  *
  *   1 British Vogue
  *   2 Beauty Awards              (Safety in Beauty London Diamond Awards)
- *   3 Vogue Business             (TODO: no logo file yet; add as id 15, put 15 here)
+ *   3 Vogue Business
  *   4 Beauty Awards Finalist     (Pure Beauty Awards Finalist)
  *   5 London on the Inside
  *   6 Salon
  *   7 The London Mother
  */
-const CLIENT_LOGO_ORDER = [14, 12, 13, 5, 8, 11];
+const CLIENT_LOGO_ORDER = [14, 12, 15, 13, 5, 8, 11];
 
 function orderLogos(items: LogoItem[]): LogoItem[] {
   const first = CLIENT_LOGO_ORDER.flatMap((id) =>
@@ -161,7 +161,16 @@ export const logoSliderData: LogoSliderData = {
       logo: asset("/assets/waldor/product_logo_slider/slide_logo14.png"),
       width: 512,
       height: 120,
-      containerClass: "max-w-[130px] sm:max-w-[150px] h-8 sm:h-9",
+      // Vogue is a key client, so both Vogue logos are shown a touch larger.
+      containerClass: "max-w-[140px] sm:max-w-[165px] h-9 sm:h-10",
+    },
+    {
+      id: 15,
+      name: "Vogue Business",
+      logo: asset("/assets/waldor/product_logo_slider/slide_logo15.png"),
+      width: 274,
+      height: 120,
+      containerClass: "max-w-[120px] sm:max-w-[140px] h-10 sm:h-12",
     },
   ]),
 };
